@@ -1,0 +1,28 @@
+/* The following version of the puzzle appeared in Life International in 1962:
+
+There are five houses.
+The Englishman lives in the red house.
+The Spaniard owns the dog.
+Coffee is drunk in the green house.
+The Ukrainian drinks tea.
+The green house is immediately to the right of the ivory house.
+The Old Gold smoker owns snails.
+Kools are smoked in the yellow house.
+Milk is drunk in the middle house.
+The Norwegian lives in the first house.
+The man who smokes Chesterfields lives in the house next to the man with the fox.
+Kools are smoked in the house next to the house where the horse is kept.
+The Lucky Strike smoker drinks orange juice.
+The Japanese smokes Parliaments.
+The Norwegian lives next to the blue house.
+
+Now, who drinks water? Who owns the zebra?
+
+Nations:   Colors:    Drinks:     Pets:      Smokes:
+1. Eng     1. Green   1. Orange   1. Dog     1. Par
+2. Spa     2. Red     2. Water    2. Zebra   2. Kool
+3. Jap     3. Yellow  3. Tea      3. Fox     3. LS
+4. Ukr     4. Blue    4. Coffee   4. Snails  4. Ch
+5. Nor     5. Ivory   5. Milk     5. Horse   5. OG
+
+*/
