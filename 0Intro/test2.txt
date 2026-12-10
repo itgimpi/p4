@@ -1,0 +1,10 @@
+10.12.2026. OOP Test 2 Grupa 1
+
+1. Robot može da se postavi na bilo koju celobrojnu poziciju na x osi. Ako se ne navede, početna pozicija je 0. Obezbedi metod za kretanje levo i metod za kretanje desno. Kretanje se izvodi u celobrojnim metrima. Obezbedi i metod ispis, koji ispisuje gde se robot nalazi na x osi u tom trenutku. U programu napravi dva robota, na dva različita načina, neka se malo kreću i da im se ispiše trenutni položaj.
+
+2. Malo bolji robot ima svoje ime, zna mu se pozicija, ima akumulator, kao i levu i desnu granicu do kojih može da ide. Svi ovi atributi su privatni. Privatan je i metod idi (sa celobrojnim metrima), koji obezbeđuje da se robot kreće. Metod idi vrši proveru da li akumulator može da izdrži taj put. Akumulator je na početku na 100% a posle svakog metra se smanji za 1%. Metod idi vrši i proveru da robot ne pređe levu ili desnu granicu i ispisuje adekvatna obaveštenja.
+Konstruktor ne sme da dozvoli da robot bude van granica. U tom slučaju ga postavi na najbližu tačku traženoj. Dodaj javne metode levo i desno za kretanje, za punjenje akumulatora(na 100%), geter za poziciju i metod za ispis imena robota, njegove trenutne pozicije i koliko je akumulator pun. Napravi i nekoliko robota.
+
+3. Napravi klasu trougao, koji ima tri strane a, b i c. Privatna je i provera da li je trougao sa tim stranama moguć. Ako nije moguć, napravi jedinični trougao. Napravi metode za obim i površinu, za provere da li je jednakostranični ili pravougli. Omogući ispis svih podataka o trouglu. Napravi i tri trougla za proveru.
+
+4. Sef ima četiri cifre, koje se vide. Ima i tajnu šifru. Može da bude otključan i zaključan. Blokira se ako se više od tri puta pogreši šifra. Kada se pravi sef, ako šifra nije ispravna, postavlja se na 1234 a ako trenutni raspored nije dobar, postavlja se na 0000. Napravi metod otključaj, koji, ako sef nije blokiran, poredi šifru i trenutne cifre na sefu, metod zaključaj, metod koji menja trenutne cifre, metod za promenu šifre i metod koji deblokira sef. Napravi neki sef.
